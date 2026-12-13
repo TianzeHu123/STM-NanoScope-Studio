@@ -1,13 +1,11 @@
 # STM NanoScope Studio
 
-Private distribution of the Windows x64 application, version **0.12.1**.
+> **Internal beta — please do not download, install, or run this software.**
+> This version is intended only for authorized internal testers.
 
-## Download and run
+A Windows desktop application for planning STM writing patterns and coordinating them with a microscope controller.
 
-1. Open [Release v0.12.1](https://github.com/TianzeHu123/STM-NanoScope-Studio/releases/tag/v0.12.1).
-2. Download `STM_NanoScope_Studio_v0.12.1_Windows_x64.zip`.
-3. Extract the complete `STM_NanoScope_Studio` folder.
-4. Run `STM_NanoScope_Studio.exe`. Keep `_internal` and `hardware_bridge` beside it.
+This repository documents the Windows x64 build, version **0.12.1**. Internal testers should follow the instructions provided by the maintainer.
 
 Chinese, English, Dutch and French are included. The distribution contains the connection tutorial and calibration guide.
 
